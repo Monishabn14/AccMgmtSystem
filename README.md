@@ -2,6 +2,10 @@
 
 A desktop banking application built with **C++17** and **FLTK**, providing clear banking logic, exact integer-cent arithmetic, persistent storage, and a clean user-friendly interface.
 
+## Project Walkthrough
+https://github.com/user-attachments/assets/df141fc4-dbb3-4db8-b8c9-52392c040714
+
+---
 ## Features
 
 - **Account Management**: Create Checking or Savings accounts with optional opening deposits, search/filter accounts live by number, name, or type, and safely close zero-balance accounts.
